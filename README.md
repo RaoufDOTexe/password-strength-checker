@@ -1,19 +1,32 @@
 # Password Strength Checker
 
-This is a simple Python program that checks the strength of a password.
+A simple Python tool that evaluates the strength of a password based on several security criteria.
 
 ## Features
 
 - Checks password length
-- Detects uppercase and lowercase letters
+- Detects lowercase and uppercase letters
 - Detects numbers
 - Detects special characters
-- Returns password strength (Weak, Medium, Strong)
+- Classifies the password as Weak, Medium, or Strong
 
 ## Technologies
 
-Python
+- Python
+- Regular Expressions (re module)
 
 ## How to run
 
+Clone the repository:
+
+git clone https://github.com/RaoufDOTexe/password-strength-checker.git
+
+Run the program:
+
 python password_checker.py
+
+## Example
+
+Enter a password: Hello123!
+
+Password strength: Strong password
